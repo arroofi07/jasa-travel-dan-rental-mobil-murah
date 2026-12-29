@@ -26,7 +26,7 @@ Aplikasi ini disiapkan sebagai image Docker production.
 9. Aktifkan HTTPS, lalu redirect `www.beritatransport.com` ke `https://beritatransport.com`.
 10. Deploy.
 
-Container mendengarkan `0.0.0.0:3000`. Build menghasilkan sekitar 1.373 halaman, jadi VPS sebaiknya punya RAM cukup untuk `next build`.
+Container mendengarkan `0.0.0.0:3000`. Image memakai Bun untuk memasang dependensi, lalu Node.js 22 untuk `next build` dan menjalankan server. Build menghasilkan sekitar 1.373 halaman, jadi VPS sebaiknya punya RAM cukup untuk `next build`.
 
 Uji lokal jika Docker tersedia:
 
