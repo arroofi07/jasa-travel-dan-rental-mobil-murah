@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { OfficeMap } from "@/components/office-map";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { offices } from "@/data/company";
@@ -12,13 +13,10 @@ export function LoketList() {
     <div className="grid gap-5">
       {offices.map((office) => {
         const maps = `https://www.google.com/maps/search/?api=1&query=${office.lat},${office.lng}`;
-        const embed = `https://www.openstreetmap.org/export/embed.html?bbox=${office.lng - 0.03}%2C${office.lat - 0.02}%2C${office.lng + 0.03}%2C${office.lat + 0.02}&layer=mapnik&marker=${office.lat}%2C${office.lng}`;
         const address = `${office.street}, ${office.locality}, ${office.region}`;
         return (
-          <Card key={office.id} className="grid gap-0 overflow-hidden rounded-none py-0 md:grid-cols-[1.2fr_0.8fr]">
-            <div className="min-h-72 bg-muted">
-              <iframe title={`Peta ${office.name}`} src={embed} loading="lazy" className="h-full min-h-72 w-full border-0" />
-            </div>
+          <Card key={office.id} className="grid gap-0 overflow-hidden rounded-xl py-0 md:grid-cols-[1.2fr_0.8fr]">
+            <OfficeMap lat={office.lat} lng={office.lng} name={office.name} href={maps} />
             <div className="grid content-start gap-3 p-5">
               <p className="text-xs font-semibold tracking-wide text-primary uppercase">{office.name}</p>
               <h3 className="text-2xl">{office.street}</h3>

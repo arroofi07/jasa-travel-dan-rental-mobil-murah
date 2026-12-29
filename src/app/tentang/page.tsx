@@ -64,7 +64,7 @@ export default function AboutPage() {
             </Button>
           </div>
         </div>
-        <div className="overflow-hidden border border-border bg-card">
+        <div className="overflow-hidden rounded-xl border border-border bg-card">
           <Image
             src={flyerMedia.src}
             alt={`Armada ${company.name}`}
@@ -78,9 +78,9 @@ export default function AboutPage() {
       <section className="wrap pb-12">
         <p className="text-xs tracking-[0.18em] text-muted-foreground uppercase">Layanan</p>
         <h2 className="mt-2 mb-6 text-3xl">Yang bisa dipesan</h2>
-        <div className="grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {serviceHubs.map((item) => (
-            <Link key={item.href} href={item.href} className="bg-background p-5 transition hover:bg-card">
+            <Link key={item.href} href={item.href} className="rounded-xl border border-border bg-card p-5 transition hover:bg-muted">
               <h3 className="text-2xl">{item.title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{item.summary}</p>
             </Link>

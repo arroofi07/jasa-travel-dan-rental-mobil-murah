@@ -15,7 +15,7 @@ export function RouteCard({ route }: { route: TravelRoute }) {
   const price = priceLines(route.priceText);
 
   return (
-    <article className="group border border-border bg-card">
+    <article className="group overflow-hidden rounded-xl border border-border bg-card">
       <Link href={route.path} className="block">
         <div className="bg-muted">
           <Image

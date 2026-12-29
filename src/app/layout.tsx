@@ -61,7 +61,16 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-  icons: { icon: "/itw/logo.png", apple: "/itw/logo.png" },
+  icons: {
+    icon: [
+      { url: "/icon.png", type: "image/png", sizes: "32x32" },
+      { url: "/itw/logo.png" },
+    ],
+    apple: [
+      { url: "/apple-icon.png", type: "image/png", sizes: "180x180" },
+      { url: "/itw/logo.png" },
+    ],
+  },
   openGraph: {
     type: "website",
     locale: company.locale,
@@ -82,7 +91,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="id" className={cn("h-full antialiased", plusJakarta.variable, fraunces.variable)} data-scroll-behavior="smooth" suppressHydrationWarning>
-      <body className="min-h-full pb-24 md:pb-0">
+      <body className="min-h-full pb-24 md:pb-0" suppressHydrationWarning>
         <ThemeScript />
         <JsonLd data={organizationGraph()} />
         <SiteHeader />

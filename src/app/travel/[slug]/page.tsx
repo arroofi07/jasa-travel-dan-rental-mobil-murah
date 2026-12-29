@@ -158,7 +158,7 @@ export default async function TravelRoutePage({ params }: { params: Promise<{ sl
         </p>
         <dl className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {facts.map(([label, value]) => (
-            <div key={label} className="border border-border bg-card p-4">
+            <div key={label} className="rounded-xl border border-border bg-card p-4">
               <dt className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">{label}</dt>
               <dd className="mt-2 font-semibold">{value}</dd>
             </div>

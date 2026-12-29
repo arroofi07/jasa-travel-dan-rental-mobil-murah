@@ -32,7 +32,7 @@ export function PageHero({
           </div>
           {children ? <div className="grid gap-4">{children}</div> : null}
         </div>
-        <figure className="overflow-hidden border border-border bg-card">
+        <figure className="overflow-hidden rounded-xl border border-border bg-card">
           <Image
             src={image}
             alt={alt}

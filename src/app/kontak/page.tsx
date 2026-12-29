@@ -51,7 +51,7 @@ export default function ContactPage() {
       />
       <section className="wrap py-12">
         <a
-          className="block bg-ink px-6 py-8 text-[#f4efe6] md:px-10"
+          className="block rounded-xl bg-ink px-6 py-8 text-[#f4efe6] md:px-10"
           href={waLink(primary.wa, defaultWaText())}
           target="_blank"
           rel="noopener noreferrer"
@@ -63,7 +63,7 @@ export default function ContactPage() {
         <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {others.map((admin) => (
             <a
-              className="border border-border bg-background p-5 transition hover:bg-card"
+              className="rounded-xl border border-border bg-background p-5 transition hover:bg-card"
               key={`${admin.short}-${admin.phone}`}
               href={waLink(admin.wa, defaultWaText())}
               target="_blank"

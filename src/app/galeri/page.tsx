@@ -39,7 +39,7 @@ export default function GalleryPage() {
         ]}
       />
       <section className="wrap py-12">
-        <figure className="overflow-hidden border border-border bg-card">
+        <figure className="overflow-hidden rounded-xl border border-border bg-card">
           <Image
             src={flyerMedia.src}
             alt="Armada Hiace dan Innova Reborn CV Idola Tebo Wisata"

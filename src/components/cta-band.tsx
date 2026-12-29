@@ -12,7 +12,7 @@ export function CtaBand({
   topic?: string;
 }) {
   return (
-    <section className="wrap mb-8 bg-ink px-6 py-10 text-[#f4efe6] md:px-10">
+    <section className="wrap mb-8 rounded-xl bg-ink px-6 py-10 text-[#f4efe6] md:px-10">
       <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
         <div>
           <h2 className="text-3xl">{title}</h2>

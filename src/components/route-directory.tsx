@@ -46,7 +46,7 @@ export function RouteDirectory({ routes }: { routes: DirectoryRoute[] }) {
 
   return (
     <div className="grid gap-8">
-      <div className="sticky top-16 z-20 grid gap-3 border border-border bg-background/95 p-4 backdrop-blur md:top-[4.75rem] lg:grid-cols-[minmax(0,1fr)_12rem_12rem_auto] lg:items-end">
+      <div className="sticky top-16 z-20 grid gap-3 rounded-xl border border-border bg-background/95 p-4 backdrop-blur md:top-[4.75rem] lg:grid-cols-[minmax(0,1fr)_12rem_12rem_auto] lg:items-end">
         <label className="grid gap-1.5 text-sm font-medium">
           Cari trayek
           <input
@@ -93,7 +93,7 @@ export function RouteDirectory({ routes }: { routes: DirectoryRoute[] }) {
       </div>
 
       {visibleCount === 0 ? (
-        <p className="border border-border bg-card p-6 text-sm text-muted-foreground">
+        <p className="rounded-xl border border-border bg-card p-6 text-sm text-muted-foreground">
           Tidak ada trayek yang cocok. Coba nama kota lain, atau chat admin untuk rute yang belum tercatat.
         </p>
       ) : (
@@ -107,7 +107,7 @@ export function RouteDirectory({ routes }: { routes: DirectoryRoute[] }) {
               <a
                 key={group.origin}
                 href={`#dari-${group.origin.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
-                className="border border-border px-3 py-1.5 text-xs font-semibold hover:bg-card"
+                className="rounded-lg border border-border px-3 py-1.5 text-xs font-semibold hover:bg-card"
               >
                 Dari {group.origin}
               </a>

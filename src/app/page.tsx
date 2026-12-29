@@ -86,7 +86,7 @@ export default function HomePage() {
               </Button>
             </div>
           </div>
-          <div className="max-w-3xl border border-white/15 bg-[#14110e]/55 p-4 backdrop-blur-md md:p-5">
+          <div className="max-w-3xl rounded-xl border border-white/15 bg-[#14110e]/55 p-4 backdrop-blur-md md:p-5">
             <p className="mb-3 text-sm text-white/80">Cari trayek, lalu buka halaman tarif.</p>
             <RoutePicker groups={groupedRouteOptions()} tone="onDark" />
           </div>
@@ -100,9 +100,9 @@ export default function HomePage() {
             <h2 id="layanan-kami" className="mt-2 text-3xl md:text-4xl">Dari Padang ke seluruh Sumatera</h2>
           </div>
         </div>
-        <div className="grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {serviceHubs.map((item) => (
-            <Link key={item.href} href={item.href} className="bg-background p-6 transition hover:bg-card">
+            <Link key={item.href} href={item.href} className="rounded-xl border border-border bg-card p-6 transition hover:bg-muted">
               <h3 className="text-2xl">{item.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.summary}</p>
             </Link>
@@ -161,7 +161,7 @@ export default function HomePage() {
             <Link
               key={item.name}
               href={item.href}
-              className={`group relative isolate min-h-56 overflow-hidden ${index === 0 || index === 1 ? "md:col-span-3 md:min-h-80" : "md:col-span-2"}`}
+              className={`group relative isolate min-h-56 overflow-hidden rounded-xl ${index === 0 || index === 1 ? "md:col-span-3 md:min-h-80" : "md:col-span-2"}`}
             >
               <Image src={homeHeroMedia.src} alt={`${item.name}, ${homeHeroMedia.alt}`} fill sizes="(max-width: 900px) 100vw, 50vw" className="object-cover transition duration-700 group-hover:scale-105" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
@@ -180,7 +180,7 @@ export default function HomePage() {
       </section>
 
       <section className="wrap py-8">
-        <figure className="overflow-hidden border border-border bg-card">
+        <figure className="overflow-hidden rounded-xl border border-border bg-card">
           <Image
             src={flyerMedia.src}
             alt={flyerMedia.alt}
@@ -208,7 +208,7 @@ export default function HomePage() {
         <div className="grid gap-4 md:grid-cols-3">
           {fleet.map((item) => (
             <figure key={item.title}>
-              <div className="relative aspect-[16/10] overflow-hidden bg-muted">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-muted">
                 <Image src={homeHeroMedia.src} alt={`${item.title}, ${homeHeroMedia.alt}`} fill sizes="(max-width: 900px) 100vw, 380px" className="object-cover" />
               </div>
               <figcaption className="pt-4">
@@ -239,7 +239,7 @@ export default function HomePage() {
       </section>
 
       <section className="wrap grid items-center gap-10 py-16 lg:grid-cols-2">
-        <div className="relative aspect-[16/10] overflow-hidden md:aspect-[5/4]">
+        <div className="relative aspect-[16/10] overflow-hidden rounded-xl md:aspect-[5/4]">
           <Image src={homeHeroMedia.src} alt={homeHeroMedia.alt} fill sizes="(max-width: 900px) 100vw, 50vw" className="object-cover" />
         </div>
         <div>
@@ -273,7 +273,7 @@ export default function HomePage() {
         <FaqList title="Pertanyaan Umum" items={[...homeFaqs]} />
       </div>
 
-      <section className="wrap mb-8 bg-ink px-6 py-10 text-[#f4efe6] md:px-10">
+      <section className="wrap mb-8 rounded-xl bg-ink px-6 py-10 text-[#f4efe6] md:px-10">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
           <div>
             <h2 className="text-3xl">Siap berangkat dari Padang?</h2>
@@ -283,7 +283,7 @@ export default function HomePage() {
             {admins.map((admin) => (
               <a
                 key={`${admin.short}-${admin.phone}`}
-                className="border border-white/10 px-3 py-2 text-sm hover:border-white/30"
+                className="rounded-xl border border-white/10 px-3 py-2 text-sm hover:border-white/30"
                 href={waLink(admin.wa, defaultWaText())}
                 target="_blank"
                 rel="noopener noreferrer"

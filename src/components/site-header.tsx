@@ -30,10 +30,11 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur-md">
-      <div className="wrap flex h-16 items-center gap-3 md:h-[4.75rem]">
+      <div className="mx-auto grid h-16 w-full max-w-7xl grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 px-4 sm:px-6 md:h-[4.75rem]">
+        <div className="flex items-center gap-2">
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger asChild>
-            <Button variant="ghost" size="icon" className="xl:hidden" aria-label="Buka menu">
+            <Button variant="ghost" size="icon" className="2xl:hidden" aria-label="Buka menu">
               <Menu />
             </Button>
           </SheetTrigger>
@@ -80,14 +81,15 @@ export function SiteHeader() {
             <span className="block text-[11px] tracking-[0.18em] text-muted-foreground uppercase">Wisata</span>
           </span>
         </Link>
+        </div>
 
-        <nav className="ml-2 hidden min-w-0 flex-1 items-center justify-center gap-0.5 xl:flex" aria-label="Navigasi utama">
+        <nav className="hidden min-w-0 items-center justify-center gap-0.5 2xl:flex" aria-label="Navigasi utama">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               className={cn(
-                "px-2.5 py-1.5 text-[13px] font-medium whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground",
+                "rounded-md px-2 py-1.5 text-[13px] font-medium whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground",
                 pathname === item.href && "text-foreground",
               )}
               aria-current={pathname === item.href ? "page" : undefined}
@@ -97,7 +99,7 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="ml-auto flex shrink-0 items-center gap-2">
+        <div className="flex shrink-0 items-center justify-end gap-2">
           <Button
             type="button"
             variant="outline"
@@ -112,7 +114,8 @@ export function SiteHeader() {
           <Button asChild variant="outline" className="hidden h-9 md:inline-flex">
             <a href={waLink(company.whatsappPrimary, defaultWaText())} target="_blank" rel="noopener noreferrer">
               <Phone />
-              {company.phoneDisplay}
+              <span className="hidden lg:inline">{company.phoneDisplay}</span>
+              <span className="lg:hidden">WhatsApp</span>
             </a>
           </Button>
           <Button asChild className="hidden h-9 lg:inline-flex">

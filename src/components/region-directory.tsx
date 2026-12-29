@@ -60,7 +60,7 @@ export function RegionDirectory({
 
   return (
     <div className="grid gap-8">
-      <div className="sticky top-16 z-20 grid gap-3 border border-border bg-background/95 p-4 backdrop-blur md:top-[4.75rem] md:grid-cols-[minmax(0,1fr)_auto] md:items-end">
+      <div className="sticky top-16 z-20 grid gap-3 rounded-xl border border-border bg-background/95 p-4 backdrop-blur md:top-[4.75rem] md:grid-cols-[minmax(0,1fr)_auto] md:items-end">
         <label className="grid gap-1.5 text-sm font-medium">
           Cari daerah
           <input
@@ -74,7 +74,7 @@ export function RegionDirectory({
       </div>
 
       {visibleCount === 0 ? (
-        <p className="border border-border bg-card p-6 text-sm text-muted-foreground">
+        <p className="rounded-xl border border-border bg-card p-6 text-sm text-muted-foreground">
           Tidak ada daerah yang cocok. Coba nama lain, atau chat admin untuk {serviceLabel.toLowerCase()}.
         </p>
       ) : null}
@@ -91,7 +91,7 @@ export function RegionDirectory({
               {group.regions.map((item) => {
                 const visible = `${item.name} ${item.h1} ${item.province}`.toLowerCase().includes(needle);
                 return (
-                  <li key={item.slug} hidden={!visible} className="border border-border bg-background">
+                  <li key={item.slug} hidden={!visible} className="overflow-hidden rounded-xl border border-border bg-background">
                     <Link href={item.path} className="block p-4 transition hover:bg-card">
                       <small className="text-xs tracking-[0.14em] text-muted-foreground uppercase">{serviceLabel}</small>
                       <strong className="mt-1 block">{item.h1}</strong>

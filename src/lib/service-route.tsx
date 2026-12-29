@@ -68,7 +68,7 @@ export function serviceHubPage(service: ServiceKey) {
               {articles.map((page) => {
                 const photo = serviceMedia(service);
                 return (
-                  <Link key={page.slug} href={page.path} className="group border border-border bg-card">
+                  <Link key={page.slug} href={page.path} className="group overflow-hidden rounded-xl border border-border bg-card">
                     <Image
                       src={photo.src}
                       alt={`${page.h1}, ${photo.alt}`}
