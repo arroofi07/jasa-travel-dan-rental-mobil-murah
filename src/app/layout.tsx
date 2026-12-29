@@ -76,9 +76,25 @@ export const metadata: Metadata = {
     locale: company.locale,
     siteName: company.name,
     url: SITE_URL,
+    images: [
+      {
+        url: "/itw/og.jpg",
+        secureUrl: "/itw/og.jpg",
+        type: "image/jpeg",
+        width: 1200,
+        height: 630,
+        alt: "CV Idola Tebo Wisata, travel Padang, Medan, Palembang, dan trayek Sumatera",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: [
+      {
+        url: "/itw/og.jpg",
+        alt: "CV Idola Tebo Wisata, travel Padang, Medan, Palembang, dan trayek Sumatera",
+      },
+    ],
   },
 };
 

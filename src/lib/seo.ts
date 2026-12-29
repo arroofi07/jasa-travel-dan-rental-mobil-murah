@@ -14,15 +14,20 @@ export function absoluteUrl(path: string) {
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
+const defaultOgImage = "/itw/og.jpg";
+const defaultOgAlt =
+  "CV Idola Tebo Wisata, travel Padang, Medan, Palembang, dan trayek Sumatera";
+
 export function pageMetadata({
   title,
   description,
   path,
-  image = "/opengraph-image",
+  image = defaultOgImage,
   type = "website",
 }: PageSeo): Metadata {
   const url = absoluteUrl(path);
   const ogImage = image ? absoluteUrl(image) : undefined;
+  const ogAlt = image === defaultOgImage ? defaultOgAlt : title;
   return {
     title,
     description,
@@ -46,14 +51,28 @@ export function pageMetadata({
       title,
       description,
       ...(ogImage
-        ? { images: [{ url: ogImage, width: 1200, height: 630, alt: title }] }
+        ? {
+            images: [
+              {
+                url: ogImage,
+                secureUrl: ogImage,
+                type:
+                  image.endsWith(".jpg") || image.endsWith(".jpeg")
+                    ? "image/jpeg"
+                    : "image/png",
+                width: 1200,
+                height: 630,
+                alt: ogAlt,
+              },
+            ],
+          }
         : {}),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      ...(ogImage ? { images: [ogImage] } : {}),
+      ...(ogImage ? { images: [{ url: ogImage, alt: ogAlt }] } : {}),
     },
   };
 }
