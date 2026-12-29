@@ -1,6 +1,6 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://pocvidolatebowisata.com";
+  "https://beritatransport.com";
 
 export const company = {
   name: "CV Idola Tebo Wisata",
