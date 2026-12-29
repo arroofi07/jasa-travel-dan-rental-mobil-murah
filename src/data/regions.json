@@ -1,0 +1,1862 @@
+[
+  {
+    "slug": "aceh-barat",
+    "name": "Aceh Barat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-barat-daya",
+    "name": "Aceh Barat Daya",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-besar",
+    "name": "Aceh Besar",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-jaya",
+    "name": "Aceh Jaya",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-selatan",
+    "name": "Aceh Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-singkil",
+    "name": "Aceh Singkil",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-tamiang",
+    "name": "Aceh Tamiang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-tengah",
+    "name": "Aceh Tengah",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-tenggara",
+    "name": "Aceh Tenggara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-timur",
+    "name": "Aceh Timur",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "aceh-utara",
+    "name": "Aceh Utara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "agam",
+    "name": "Agam",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "asahan",
+    "name": "Asahan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "banda-aceh",
+    "name": "Banda Aceh",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bandar-lampung",
+    "name": "Bandar Lampung",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bangka",
+    "name": "Bangka",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bangka-barat",
+    "name": "Bangka Barat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bangka-selatan",
+    "name": "Bangka Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bangka-tengah",
+    "name": "Bangka Tengah",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "banyuasin",
+    "name": "Banyuasin",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "batam",
+    "name": "Batam",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "batanghari",
+    "name": "Batanghari",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "batu-bara",
+    "name": "Batu Bara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "belitung",
+    "name": "Belitung",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "belitung-timur",
+    "name": "Belitung Timur",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bener-meriah",
+    "name": "Bener Meriah",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bengkalis",
+    "name": "Bengkalis",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bengkulu",
+    "name": "Bengkulu",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bengkulu-selatan",
+    "name": "Bengkulu Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bengkulu-tengah",
+    "name": "Bengkulu Tengah",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bengkulu-utara",
+    "name": "Bengkulu Utara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "berastagi",
+    "name": "Berastagi",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "binjai",
+    "name": "Binjai",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bintan",
+    "name": "Bintan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bireuen",
+    "name": "Bireuen",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "bukittinggi",
+    "name": "Bukittinggi",
+    "services": [
+      "paket-wisata",
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance"
+    ]
+  },
+  {
+    "slug": "bungo",
+    "name": "Bungo",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "dairi",
+    "name": "Dairi",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "deli-serdang",
+    "name": "Deli Serdang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "dharmasraya",
+    "name": "Dharmasraya",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "dumai",
+    "name": "Dumai",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "empat-lawang",
+    "name": "Empat Lawang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "gayo-lues",
+    "name": "Gayo Lues",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "gunungsitoli",
+    "name": "Gunungsitoli",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "humbang-hasundutan",
+    "name": "Humbang Hasundutan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "indragiri-hilir",
+    "name": "Indragiri Hilir",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "indragiri-hulu",
+    "name": "Indragiri Hulu",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "jambi",
+    "name": "Jambi",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "kampar",
+    "name": "Kampar",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "karimun",
+    "name": "Karimun",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "karo",
+    "name": "Karo",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "kaur",
+    "name": "Kaur",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "kepahiang",
+    "name": "Kepahiang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "kepulauan-anambas",
+    "name": "Kepulauan Anambas",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "kepulauan-mentawai",
+    "name": "Kepulauan Mentawai",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "kepulauan-meranti",
+    "name": "Kepulauan Meranti",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "kerinci",
+    "name": "Kerinci",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "kuantan-singingi",
+    "name": "Kuantan Singingi",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "labuhanbatu",
+    "name": "Labuhanbatu",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "labuhanbatu-selatan",
+    "name": "Labuhanbatu Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "labuhanbatu-utara",
+    "name": "Labuhanbatu Utara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lahat",
+    "name": "Lahat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lampung-barat",
+    "name": "Lampung Barat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lampung-selatan",
+    "name": "Lampung Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lampung-tengah",
+    "name": "Lampung Tengah",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lampung-timur",
+    "name": "Lampung Timur",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lampung-utara",
+    "name": "Lampung Utara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "langkat",
+    "name": "Langkat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "langsa",
+    "name": "Langsa",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lebong",
+    "name": "Lebong",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lhokseumawe",
+    "name": "Lhokseumawe",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lima-puluh-kota",
+    "name": "Lima Puluh Kota",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lingga",
+    "name": "Lingga",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "lubuk-linggau",
+    "name": "Lubuk Linggau",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "mandailing-natal",
+    "name": "Mandailing Natal",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "medan",
+    "name": "Medan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "merangin",
+    "name": "Merangin",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "mesuji",
+    "name": "Mesuji",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "metro",
+    "name": "Metro",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "muara-enim",
+    "name": "Muara Enim",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "muaro-jambi",
+    "name": "Muaro Jambi",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "mukomuko",
+    "name": "Mukomuko",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "musi-banyuasin",
+    "name": "Musi Banyuasin",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "musi-rawas",
+    "name": "Musi Rawas",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "musi-rawas-utara",
+    "name": "Musi Rawas Utara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "nagan-raya",
+    "name": "Nagan Raya",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "natuna",
+    "name": "Natuna",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "nias",
+    "name": "Nias",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "nias-barat",
+    "name": "Nias Barat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "nias-selatan",
+    "name": "Nias Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "nias-utara",
+    "name": "Nias Utara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "ogan-ilir",
+    "name": "Ogan Ilir",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "ogan-komering-ilir",
+    "name": "Ogan Komering Ilir",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "ogan-komering-ulu",
+    "name": "Ogan Komering Ulu",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "ogan-komering-ulu-selatan",
+    "name": "Ogan Komering Ulu Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "ogan-komering-ulu-timur",
+    "name": "Ogan Komering Ulu Timur",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "padang",
+    "name": "Padang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "paket-wisata",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance"
+    ]
+  },
+  {
+    "slug": "padang-lawas",
+    "name": "Padang Lawas",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "padang-lawas-utara",
+    "name": "Padang Lawas Utara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "padang-panjang",
+    "name": "Padang Panjang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "padang-pariaman",
+    "name": "Padang Pariaman",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "padang-sidempuan",
+    "name": "Padang Sidempuan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pagar-alam",
+    "name": "Pagar Alam",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pakpak-bharat",
+    "name": "Pakpak Bharat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "palembang",
+    "name": "Palembang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pangkal-pinang",
+    "name": "Pangkal Pinang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "parapat",
+    "name": "Parapat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pariaman",
+    "name": "Pariaman",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pasaman",
+    "name": "Pasaman",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pasaman-barat",
+    "name": "Pasaman Barat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "payakumbuh",
+    "name": "Payakumbuh",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pekanbaru",
+    "name": "Pekanbaru",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pelalawan",
+    "name": "Pelalawan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pematang-siantar",
+    "name": "Pematang Siantar",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "penukal-abab-lematang-ilir",
+    "name": "Penukal Abab Lematang Ilir",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pesawaran",
+    "name": "Pesawaran",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pesisir-barat",
+    "name": "Pesisir Barat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pesisir-selatan",
+    "name": "Pesisir Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pidie",
+    "name": "Pidie",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pidie-jaya",
+    "name": "Pidie Jaya",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "prabumulih",
+    "name": "Prabumulih",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "pringsewu",
+    "name": "Pringsewu",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "rejang-lebong",
+    "name": "Rejang Lebong",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "rokan-hilir",
+    "name": "Rokan Hilir",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "rokan-hulu",
+    "name": "Rokan Hulu",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "sabang",
+    "name": "Sabang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "samosir",
+    "name": "Samosir",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "sarolangun",
+    "name": "Sarolangun",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "sawah-lunto",
+    "name": "Sawah Lunto",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "seluma",
+    "name": "Seluma",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "serdang-bedagai",
+    "name": "Serdang Bedagai",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "siak",
+    "name": "Siak",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "sibolga",
+    "name": "Sibolga",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "sijunjung",
+    "name": "Sijunjung",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "simalungun",
+    "name": "Simalungun",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "simeulue",
+    "name": "Simeulue",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "solok",
+    "name": "Solok",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "solok-selatan",
+    "name": "Solok Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "subulussalam",
+    "name": "Subulussalam",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "sungai-penuh",
+    "name": "Sungai Penuh",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tanah-datar",
+    "name": "Tanah Datar",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tanggamus",
+    "name": "Tanggamus",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tanjung-balai",
+    "name": "Tanjung Balai",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tanjung-jabung-barat",
+    "name": "Tanjung Jabung Barat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tanjung-jabung-timur",
+    "name": "Tanjung Jabung Timur",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tanjung-pinang",
+    "name": "Tanjung Pinang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tapanuli-selatan",
+    "name": "Tapanuli Selatan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tapanuli-tengah",
+    "name": "Tapanuli Tengah",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tapanuli-utara",
+    "name": "Tapanuli Utara",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tebing-tinggi",
+    "name": "Tebing Tinggi",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tebo",
+    "name": "Tebo",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "toba",
+    "name": "Toba",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tulang-bawang",
+    "name": "Tulang Bawang",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "tulang-bawang-barat",
+    "name": "Tulang Bawang Barat",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  },
+  {
+    "slug": "way-kanan",
+    "name": "Way Kanan",
+    "services": [
+      "jasa-ambulance",
+      "rental-mobil",
+      "rental-hiace",
+      "rental-bus-pariwisata",
+      "rental-ambulance",
+      "paket-wisata"
+    ]
+  }
+]
